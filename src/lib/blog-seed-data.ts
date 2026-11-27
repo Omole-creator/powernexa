@@ -2717,4 +2717,223 @@ A 0.5HP pump fits a 2.5kVA. A 1HP pump fits a 3.5kVA. A 1.5HP pump fits a 5kVA.
 
 Pump in the afternoon or when NEPA is on, switch off the AC while the pump starts, and don't leave it running longer than the tank needs. Do that, and your pump and your inverter can work together without trouble.`,
   },
+  {
+    slug: "how-many-solar-panels-do-i-need",
+    title: "How Many Solar Panels Do I Need? A Simple Guide for Homes in Ikoyi, Isolo and Across Lagos",
+    excerpt:
+      "How many 550W panels go with a 1.5kVA, 2.5kVA, 3.5kVA, 5kVA or 10kVA inverter, how many it takes to charge a 24V 200Ah or 5kWh battery, and how to work it out for your home.",
+    category: "Guides",
+    tags: ["solar panels", "sizing", "batteries"],
+    focusKeyword: "how many solar panels do i need",
+    metaTitle: "How Many Solar Panels Do I Need? Inverter by Inverter",
+    metaDescription:
+      "How many solar panels do I need? See the panel count for a 1.5kVA to 10kVA inverter, for a 24V 200Ah or 5kWh battery, and how to work out your own home.",
+    featuredImage: "https://www.powernexasolutions.site/images/blog/how-many-solar-panels-do-i-need-roof.jpg",
+    featuredImageAlt: "How many solar panels do I need: six solar panels on the roof of a house under a blue sky",
+    authorName: "PowerNexa Solutions Team",
+    publishedDaysAgo: 0,
+    content: `Solar panels do two jobs. They run your home in the day, and they charge your battery for the night. So how many you need comes down to how much power you use, how big your battery is, and how many panels your inverter can take.
+
+But if you're planning solar for a flat in Ikoyi or a house in Isolo, you may be asking: how many solar panels do I need for my inverter?
+
+The answer depends largely on your battery and what you run in the day, not just on the inverter's kVA.
+
+As a starting point, most Lagos homes use 2 panels on a 1.5kVA inverter, 4 on a 3.5kVA, 6 on a 5kVA and 12 on a 10kVA. All of these are 550W panels.
+
+This guide shows where those numbers come from, so you can see where your home fits.
+
+## How Much Power Does One Solar Panel Give in Lagos?
+
+About 1.6kWh a day from a 550W panel, on a good day.
+
+Lagos gets about 4 hours of strong sun a day across the year. A panel rarely gives its full rating, because heat, dust and wiring all take a share. After those losses, it gives about three quarters of its rating.
+
+So: 550 watts x 4 hours x 0.75 is about 1,650 watt-hours, or 1.6kWh.
+
+In the rainy season, especially July and August, the strong sun drops to about 3 hours. Then the same panel gives closer to 1.2kWh a day. Harmattan haze cuts it too.
+
+A common mix-up: "550W" doesn't mean the panel gives 550 watts from morning to evening. It's the most it gives at one moment, in perfect test conditions. Early morning and late afternoon, it gives far less.
+
+## How Many Solar Panels Do I Need for a 1.5kVA Inverter?
+
+Usually 2 panels of 550W.
+
+Two panels give about 3.2kWh on a good day. That's enough to refill a small lithium battery of about 1.2kWh and run lights, fans, a TV and laptops in the day.
+
+The same answer works if your inverter is sold as 1.5kW instead of 1.5kVA.
+
+Small inverters often accept fewer panels than big ones. Check the "max PV input" on the label before you buy a third panel. Panels past that limit add nothing.
+
+## How Many Solar Panels Do I Need for a 2kVA or 2.5kVA Inverter?
+
+Usually 3, sometimes 4.
+
+Three 550W panels give about 4.8kWh on a good day. That covers a battery of about 2.5kWh, plus a fridge, fans and a TV in the day.
+
+Go to 4 if your battery is bigger, or if you want the rainy months covered too. Again, check the inverter's solar input limit first.
+
+## How Many Solar Panels Do I Need for a 3.5kVA Inverter in Surulere or Yaba?
+
+Usually 4 panels of 550W.
+
+Four panels give about 6.4kWh on a good day, and about 4.8kWh in July and August. That can refill a lithium battery of about 3.6kWh and still run a fridge, fans, a TV and lights in the day.
+
+Go toward 6 panels if you run more in the day or add a bigger battery. Only do this if your inverter's solar input allows it. Some 3.5kVA inverters accept a lot less solar than others.
+
+Our guide on [what a 3.5kVA inverter can carry](/blog/what-can-a-3-5kva-inverter-carry) covers the rest of the home at this size.
+
+## How Many Solar Panels Do I Need for a 5kVA Inverter?
+
+Usually 6 panels of 550W, and up to 10.
+
+![Rows of dark solar panels on a sloped roof under a light blue sky](/images/blog/how-many-solar-panels-do-i-need-panels.jpg)
+
+*Photo: Unsplash*
+
+Six panels give about 9.6kWh on a good day, and about 7.2kWh in the rainy months. That refills a 5kWh lithium battery and runs a fridge, freezer, fans and TV in the day.
+
+Go toward 10 panels if you run an AC in the day or have a bigger battery.
+
+If you're using 600W panels, 5 to 6 is the usual count. Each 600W panel gives about 1.8kWh on a good day.
+
+Many 5kVA inverters use a 48V battery. The battery's voltage changes how the panels are wired together, not so much how many you need. That wiring is your installer's job.
+
+Our guide on [what a 5kVA inverter can carry](/blog/what-can-a-5kva-inverter-carry) covers the rest of the home at this size.
+
+## How Many Solar Panels Do I Need for a 10kVA Inverter in Lekki or Magodo?
+
+Usually 12 panels of 550W.
+
+Twelve panels give about 19kWh on a good day. That refills a 10kWh battery and helps carry ACs and other heavy loads in the afternoon.
+
+At this size, the panels are often split across two solar inputs on the inverter. Roof space starts to matter too, which we cover below.
+
+## How Many Solar Panels Do I Need to Charge a 24V 200Ah Battery?
+
+About 3 panels on a sunny day, and 4 to be safe all year.
+
+First, turn the battery into kWh. Multiply the voltage by the Ah: 24V x 200Ah is 4,800 watt-hours, or 4.8kWh.
+
+You don't use all of that:
+
+- A lithium battery is used to about 85%, so you refill about 4.1kWh
+- A tubular battery is used to about half, so you refill about 2.4kWh
+
+Add about 10% for losses while charging. Then divide by what one panel gives:
+
+- Lithium: about 4.5kWh ÷ 1.6 is about 3 panels on a sunny day, 4 in July and August
+- Tubular: about 2.6kWh ÷ 1.6 is about 2 panels on a sunny day, 3 in the rainy months
+
+That's only to refill the battery. Anything you run in the day comes on top, so most homes add one or two more.
+
+Many people mix up Ah and kWh. Ah alone doesn't tell you how much a battery holds. A 12V 200Ah battery holds half of what a 24V 200Ah battery holds.
+
+## How Many Solar Panels Do I Need to Charge a 5kWh Lithium Battery?
+
+About 3 to refill it, and about 6 to refill it and run your home in the day.
+
+A 5kWh lithium battery used to 85% gives about 4.25kWh. Add 10% for charging losses and you need about 4.7kWh back. That's 3 panels on a sunny day, and 4 in the rainy months.
+
+Most homes also run a fridge, fans and a TV while the sun is up. That's why a 5kVA inverter with a 5kWh battery usually gets 6 panels.
+
+The same goes for four 12V 200Ah tubular batteries. Together they hold 9.6kWh on the label, but you only use about half. So they need about the same panels as a 5kWh lithium battery.
+
+Our guide on [how to calculate inverter battery backup time](/blog/how-to-calculate-inverter-battery-backup-time) shows how long each battery lasts at night.
+
+## How Many Solar Panels Do I Need for a 3 or 4 Bedroom House in Ikorodu or Gbagada?
+
+It depends on what you run, not how many rooms you have.
+
+These are common starting points:
+
+| Home | What usually runs | Starting point |
+|---|---|---|
+| Small flat | Lights, fans, TV, laptops | 1.5kVA inverter, 2 panels |
+| 1 to 2 bedroom flat | The above plus a fridge or freezer | 3.5kVA inverter, 4 panels |
+| 3 bedroom flat | A full flat, including one AC | 5kVA inverter, 6 panels |
+| 4 bedroom house or duplex | 2 or more ACs, pumping machine | 10kVA inverter, 12 panels |
+
+A 4-bedroom house with no AC can need fewer panels than a 2-bedroom flat that runs an AC all afternoon. The AC is what moves the number most.
+
+If you're not sure what your home needs, PowerNexa can size it for you.
+
+## How Do I Work Out How Many Solar Panels I Need?
+
+In three steps.
+
+1. Add up what you use in a day. For each appliance, multiply its watts by the hours it runs, then divide by 1,000 to get kWh.
+2. Divide that total by 1.6. That's how many 550W panels you need on a good day.
+3. Divide the same total by 1.2. That's how many you need to stay covered in July and August.
+
+Here's an example for a flat in Ojodu:
+
+| Appliance | Use | kWh a day |
+|---|---|---|
+| Fridge (150W) | Motor runs about 12 hours | about 1.8 |
+| 4 fans (70W each) | 8 hours | about 2.2 |
+| TV (100W) | 5 hours | 0.5 |
+| 10 LED bulbs (10W each) | 6 hours | 0.6 |
+| 2 laptops (60W each) | 5 hours | 0.6 |
+| **Total** | | **about 5.7** |
+
+5.7 ÷ 1.6 is about 3.6, so 4 panels on a good day. 5.7 ÷ 1.2 is about 4.75, so 5 panels to stay covered in the rainy months.
+
+Then check two things: that your battery is big enough to hold the night's share, and that your inverter can take that many panels. Our guide on [what size inverter you need](/blog/what-size-inverter-do-i-need) helps with the inverter side.
+
+## Can I Add More Solar Panels Later?
+
+Sometimes, but it's better to plan for it from the start.
+
+Every inverter has a limit on how many panels it can take. Once you reach it, more panels do nothing. And mixing a new panel size with your old ones can pull the whole row down to the weakest panel.
+
+Better choice:
+
+- Size the panels for your home from day one
+- Pick an inverter whose solar input has room for a few more panels later
+
+Less suitable choice:
+
+- Buying a small inverter and trying to add panels to it later
+- Adding panels of a different size to an old row
+
+## Do I Have Enough Roof Space in Ajah or Festac?
+
+Usually, for a home system.
+
+A 550W panel is about 2.3 metres long and 1.1 metres wide. Six panels need about 15 square metres of roof. Twelve need about 30.
+
+Shade matters as much as space. A water tank, a taller building next door or a tree can shade part of a panel and cut what the whole row gives. Your installer should check the roof at different times of day before deciding where the panels go.
+
+## Is It Safe to Install Solar Panels Yourself?
+
+It's not a good idea.
+
+Solar panels make power whenever light falls on them, and you can't switch them off. Wired together, they can carry a high DC voltage that can give a serious shock or start a fire if a connection is wrong.
+
+Panels also need a firm mount on the roof, so wind and rain don't loosen them. Leave the fitting and wiring to a qualified installer.
+
+## What to Tell an Installer in Sangotedo, Victoria Island or Anywhere in Lagos
+
+Before you ask for a quote, note:
+
+- The appliances you want to run, and roughly how many hours each one runs
+- What you run in the day, and what you run at night
+- Whether you have an AC, freezer or pumping machine
+- Your inverter and battery, if you already have them, with a photo of their labels
+- Where on the roof the panels could go, and anything that shades it
+
+That list makes it much easier to get the panel count right the first time.
+
+PowerNexa supplies and installs solar panels, inverters and batteries sized for your home, from start to finish. You can read how we do it on our [solar panel installation](/services/solar-panel-installation) page, or [get a quote](/get-a-quote) to get started.
+
+## The Bottom Line: How Many Solar Panels Do I Need?
+
+Enough to refill your battery and run your home in the day. For most Lagos homes, that's 2 panels on a 1.5kVA, 4 on a 3.5kVA, 6 on a 5kVA and 12 on a 10kVA, all 550W.
+
+The simplest way to see it:
+
+Each 550W panel gives about 1.6kWh on a good day, and about 1.2kWh in the rainy season.
+
+Add up what you use, divide by those numbers, and check that your inverter can take that many panels. If the count also covers July and August, your panels should keep up with your home on most days of the year.`,
+  },
 ];

@@ -2936,4 +2936,192 @@ Each 550W panel gives about 1.6kWh on a good day, and about 1.2kWh in the rainy 
 
 Add up what you use, divide by those numbers, and check that your inverter can take that many panels. If the count also covers July and August, your panels should keep up with your home on most days of the year.`,
   },
+  {
+    slug: "band-a-tariff-in-lagos",
+    title: "Band A Tariff in Lagos: Why Your Light Bill Went Up in Lekki, Ikeja and Beyond",
+    excerpt:
+      "What Band A means, what it costs per kWh, how to check your band, what to do if you don't get 20 hours of light, and how to bring the bill down.",
+    category: "Guides",
+    tags: ["electricity bill", "band a", "solar"],
+    focusKeyword: "band a tariff in lagos",
+    metaTitle: "Band A Tariff in Lagos: Why Your Light Bill Went Up",
+    metaDescription:
+      "Band A tariff in Lagos explained: the rate per kWh, why bills went up, how to check your band, your right to 20 hours of light, and how to cut the bill.",
+    featuredImage: "https://www.powernexasolutions.site/images/blog/band-a-tariff-in-lagos-meter.jpg",
+    featuredImageAlt: "Band A tariff in Lagos: rows of electricity meters on a wall",
+    authorName: "PowerNexa Solutions Team",
+    publishedDaysAgo: 0,
+    content: `The Band A tariff in Lagos is the price you pay for each unit of electricity if your area is in Band A. Band A areas are meant to get at least 20 hours of light a day, and they pay the highest price for it.
+
+But if your units in Lekki or Ikeja now finish twice as fast as they used to, you may be wondering: why did my light bill go up, and what can I do about it?
+
+The answer depends largely on two things: the band your street's feeder is in, and what you run while NEPA is on.
+
+## What Is Band A?
+
+Band A is the top service band. It's for areas whose feeder is meant to get at least 20 hours of light a day, on average.
+
+Every home is linked to a feeder, a line from the DisCo that serves a group of streets. The regulator puts each feeder in a band, from A to E, by how many hours of light it is meant to get:
+
+| Band | Light it is meant to get each day |
+|---|---|
+| A | At least 20 hours |
+| B | At least 16 hours |
+| C | At least 12 hours |
+| D | At least 8 hours |
+| E | At least 4 hours |
+
+A common mix-up: the band isn't about your house or how rich the area looks. Two houses on the same street share a feeder, so they share a band. A street in Surulere can be Band A while a street in Ikoyi is not.
+
+## How Much Is the Band A Tariff in Lagos Per kWh?
+
+About ₦209.50 for each kWh, before 7.5% VAT. That was the published rate in late 2026.
+
+One kWh is one "unit" on your prepaid meter. So with ₦10,000 of Band A credit, you get roughly 44 units after VAT.
+
+Rates do change. Lagos now has its own electricity regulator, the Lagos State Electricity Regulatory Commission (LASERC), and the DisCos post their current rates on their websites. Check your DisCo's tariff page before you plan around any figure, including this one.
+
+Bands B to E pay much less per unit, because they get fewer hours of light.
+
+## Why Did My Light Bill Go Up in Ikeja or Yaba?
+
+Because the Band A price per unit more than tripled in 2024.
+
+In April 2024, the regulator raised the Band A rate from about ₦68 to ₦225 per kWh. A month later it was cut to ₦206.80, and it later settled at ₦209.50.
+
+So if your home runs the same fridge, fans and AC as before, the same units now cost about three times more.
+
+There are a few other reasons a bill can jump:
+
+- Your feeder moved into Band A. Your light may have improved, but each unit costs more.
+- You run more while NEPA is on. With 20 hours of light, the AC, freezer and water heater run longer, and you pay for every hour.
+- You don't have a meter. Without one, you get an estimated bill, which can be far from what you used.
+
+## How Do I Check If My Area Is Band A?
+
+Look at your vending receipt or bill first.
+
+The receipt you get when you buy units, or your monthly bill if you're postpaid, shows your tariff class. Band A is usually written there.
+
+If it isn't clear:
+
+- Check your DisCo's website. DisCos are required to let you look up your feeder and band with your meter or account number.
+- Call your DisCo's customer care line with your meter number.
+- Ask neighbours on the same street. They're on the same feeder, so they're in the same band.
+
+## Can I Change From Band A to Band B in Surulere or Gbagada?
+
+Not by asking for it.
+
+You don't pick your band. It follows your feeder and the hours of light that feeder gets.
+
+What you can do is report it when your feeder doesn't get Band A hours. The rules say that if a DisCo fails to give a Band A feeder its promised supply for seven days in a row, the feeder should be moved down to the band that matches the hours it got.
+
+Keep a simple log for a week: the time NEPA brought light and the time they took it. That makes your complaint much stronger.
+
+## What Can I Do If I'm Paying Band A but Not Getting 20 Hours of Light?
+
+Complain to your DisCo first, in writing.
+
+Give them your meter number, your address and your log of light hours. Ask for a complaint reference number.
+
+If they don't resolve it, you can take the complaint to the regulator's customer forum. In Lagos, that is now handled under LASERC.
+
+In some months, the regulator has also ordered DisCos to compensate Band A customers on feeders that fell short of their hours. Ask your DisCo whether any such order covers your feeder.
+
+## What Uses the Most Units in a Lagos Home?
+
+Usually the AC, then anything that heats.
+
+![An air conditioner's outdoor unit mounted on a wall under a metal roof](/images/blog/band-a-tariff-in-lagos-ac.jpg)
+
+*Photo: Unsplash*
+
+Here is roughly what common appliances cost at ₦209.50 per kWh, before VAT:
+
+| Appliance | Use | kWh a day | Cost a day | Cost a month |
+|---|---|---|---|---|
+| 1.5HP AC (about 1,200W) | 8 hours at night | about 9.6 | about ₦2,000 | about ₦60,000 |
+| Fridge (150W) | Motor runs about 12 hours | about 1.8 | about ₦380 | about ₦11,300 |
+| Pressing iron (1,200W) | 30 minutes | about 0.6 | about ₦125 | about ₦3,800 |
+| 4 fans (70W each) | 8 hours | about 2.2 | about ₦470 | about ₦14,100 |
+| 10 LED bulbs (10W each) | 6 hours | 0.6 | about ₦125 | about ₦3,800 |
+
+Your figures will differ. An older AC, a warm room or a low thermostat setting all use more. But the pattern holds in most homes: one AC running at night can cost more than everything else in the house put together.
+
+## How Can I Reduce My Electricity Bill at Home in Ajah or Festac?
+
+Start with the AC, then the things that heat.
+
+These steps help without spending much:
+
+- Set the AC to 24 or 25°C instead of 16 or 18°C, and close the doors and windows of the room.
+- Switch off the water heater once the water is hot. Don't leave it on all day.
+- Iron clothes in one go, once or twice a week, not a few pieces every morning.
+- Keep the freezer full and its door seal clean, so the motor runs less.
+- Switch from old bulbs to LED.
+- Switch off TVs and decoders at the wall, not just with the remote.
+
+Better choice:
+
+- An inverter-type AC, which slows down once the room is cool instead of starting and stopping
+- A prepaid meter, so you only pay for the units you use
+
+Less suitable choice:
+
+- An old AC running all night at its lowest setting
+- An estimated bill, where you can't see what you used
+
+If you don't have a meter yet, ask your DisCo about getting one under the Meter Asset Provider (MAP) scheme.
+
+## Can Solar Reduce My Band A Bill in Lekki or Magodo?
+
+Yes, by the units it gives you in the day. It won't bring your bill to zero on its own.
+
+Every unit your solar panels make is a unit you don't buy from the DisCo. In Lagos, a 550W panel gives about 1.6kWh on a good day, and about 1.2kWh in July and August. At Band A rates, that's about ₦335 of units a day from one panel on a good day.
+
+So 6 panels can give about 9.6kWh on a good day, which is about the same as one AC running for 8 hours.
+
+There are limits:
+
+- Solar only saves money on power you use. What runs in the day, like the fridge, fans and an AC in the afternoon, comes straight from the panels.
+- To use solar at night, you need a battery big enough to store it. Without one, your night use still comes from NEPA.
+- Cloudy and rainy days give less, so the savings change from month to month.
+
+How much you save depends on your home. A family in Magodo that runs ACs all afternoon can save far more than a couple in Ikorodu who are out until evening.
+
+If you're not sure what your home needs, PowerNexa can size it for you.
+
+Our guide on [how many solar panels you need](/blog/how-many-solar-panels-do-i-need) shows how to match panels to what you run, and [solar energy for home in Lagos](/blog/solar-energy-for-home-in-lagos) covers the whole system.
+
+## Is It Safe to Bypass the Meter to Cut the Bill?
+
+No, and it's illegal.
+
+Bypassing or tampering with a meter can give a serious shock or start a fire, and DisCos can disconnect you and charge you heavily for it. If you think your meter is faulty or reading too high, ask your DisCo to test it. Leave anything inside the meter or the DB to a qualified electrician.
+
+## What to Tell an Installer in Sangotedo, Victoria Island or Anywhere in Lagos
+
+If you're thinking about solar to cut your Band A bill, note these first:
+
+- How much you spend on units in a month
+- Your band, from your vending receipt
+- The appliances you run, and roughly how many hours each one runs
+- What you run in the day, and what you run at night
+- Whether you have an AC, freezer or pumping machine
+
+That list makes it much easier to size a system that cuts the bill where it matters most.
+
+PowerNexa supplies and installs solar panels, inverters and batteries, and handles everything from start to finish. You can read how we do it on our [solar panel installation](/services/solar-panel-installation) page, or [get a quote](/get-a-quote) to get started.
+
+## The Bottom Line: Why Did the Band A Tariff in Lagos Push My Bill Up?
+
+Because each unit now costs about ₦209.50 before VAT, roughly three times what it cost before April 2024, and Band A homes use more units because they get more hours of light.
+
+The simplest way to see it:
+
+Every unit you don't use, or make yourself, is about ₦209.50 you don't pay.
+
+Check your band, and hold your DisCo to the 20 hours you pay for. Cut back on the AC and the things that heat. Then look at solar for the power you use in the day, so fewer of those ₦209.50 units come from the meter.`,
+  },
 ];

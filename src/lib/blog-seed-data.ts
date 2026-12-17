@@ -3124,4 +3124,187 @@ Every unit you don't use, or make yourself, is about ₦209.50 you don't pay.
 
 Check your band, and hold your DisCo to the 20 hours you pay for. Cut back on the AC and the things that heat. Then look at solar for the power you use in the day, so fewer of those ₦209.50 units come from the meter.`,
   },
+  {
+    slug: "how-to-run-ac-on-solar",
+    title: "How to Run AC on Solar: A Simple Guide for Homes in Ajah, Surulere and Across Lagos",
+    excerpt:
+      "Can solar carry your AC in the day, at night and without a battery? The inverter size, battery and panels a 1HP, 1.5HP or 2HP AC needs, and how to make it last longer.",
+    category: "Guides",
+    tags: ["air conditioner", "solar", "sizing"],
+    focusKeyword: "how to run ac on solar",
+    metaTitle: "How to Run AC on Solar: Day, Night and Without Battery",
+    metaDescription:
+      "How to run AC on solar in Lagos: the inverter, battery and panels a 1HP, 1.5HP or 2HP AC needs, running it at night, and why no battery is a bad idea.",
+    featuredImage: "https://www.powernexasolutions.site/images/blog/how-to-run-ac-on-solar-split-ac.jpg",
+    featuredImageAlt: "How to run AC on solar: a white split air conditioner on a living room wall",
+    authorName: "PowerNexa Solutions Team",
+    publishedDaysAgo: 0,
+    content: `Running an AC on solar means the panels, the battery and the inverter carry the AC instead of NEPA or the generator. It works, but only when all three are sized for the AC from the start.
+
+But if the heat in your flat in Ajah or Surulere keeps you awake every time NEPA takes light, you may be wondering: how to run AC on solar, and can it carry it all night?
+
+The answer depends largely on two things: the type of AC you have, and how big your battery is.
+
+In the day, a well-sized system can carry a 1HP or 1.5HP AC on sunshine alone. At night, the battery does all the work, and that's where most of the cost sits.
+
+## Can Solar Run an AC?
+
+Yes, if the system is built for it.
+
+A small solar setup made for lights, fans and a TV won't carry an AC. The AC is usually the heaviest thing in a Lagos home. One AC can use more power than everything else in the house put together.
+
+So check three things: whether your inverter can start the AC, whether your battery can hold it for the hours you want, and whether you have enough panels to refill that battery.
+
+## Inverter AC or Non-Inverter AC: Which One Works Better on Solar?
+
+An inverter AC, by a wide margin.
+
+A common mix-up: "inverter AC" has nothing to do with your solar inverter. It's the name for the type of motor inside the AC.
+
+- An inverter AC starts slowly and slows down once the room is cool. It draws less at start-up and uses less power through the night.
+- A non-inverter AC (the older, cheaper type) runs at full power, stops, then starts again. Each time it starts, it can pull three to five times its normal power for a moment.
+
+That start-up pull is what trips the overload alarm on many inverters. It also drains the battery faster, because the AC never slows down.
+
+Better choice:
+
+- An inverter AC, especially if you're buying a new one anyway
+
+Less suitable choice:
+
+- An old non-inverter AC on a small inverter
+- Two non-inverter ACs that can start at the same moment
+
+## How Many Watts Does an AC Use?
+
+Check the label, because the HP doesn't tell you exactly.
+
+The HP on an AC tells you how much it cools, not how many watts it uses. Two 1.5HP ACs from different makers can use very different power. Look for "rated power" or "input power" in watts on the sticker on the side of the indoor unit.
+
+As a rough guide:
+
+| AC | Power it uses | Start-up |
+|---|---|---|
+| 1HP inverter AC | 600 to 900W | Gentle |
+| 1.5HP inverter AC | 900 to 1,300W | Gentle |
+| 2HP inverter AC | 1,400 to 1,900W | Gentle |
+| 1HP or 1.5HP non-inverter AC | 900 to 1,500W | A big surge, three to five times its running power |
+
+Once the room is cool, a 1HP inverter AC often settles at about 700W on average. We use that figure below.
+
+## What Size Inverter Do I Need to Run an AC in Lekki or Ikeja?
+
+It depends on the AC, and on what else runs with it.
+
+| AC | Inverter to look at |
+|---|---|
+| One 1HP inverter AC | 3.5kVA |
+| One 1.5HP inverter AC | 5kVA |
+| One 1.5HP non-inverter AC | 5kVA, with little else starting at the same time |
+| One 2HP AC, or two 1HP ACs | 5kVA with a large battery, or 10kVA |
+| Two or more 1.5HP ACs | 10kVA |
+
+These are starting points, not rules. A 3.5kVA can carry a 1HP inverter AC alongside your fans, lights and fridge. A 2HP AC is too much for it.
+
+Our guides on [what a 3.5kVA inverter can carry](/blog/what-can-a-3-5kva-inverter-carry) and [what a 5kVA inverter can carry](/blog/what-can-a-5kva-inverter-carry) go appliance by appliance at those sizes.
+
+## How to Run AC on Solar in the Day in Gbagada or Yaba
+
+Run it while the sun is strong, from about 10am to 4pm.
+
+![A house with rows of solar panels covering its roof](/images/blog/how-to-run-ac-on-solar-roof-panels.jpg)
+
+*Photo: Unsplash*
+
+In those hours, the panels can carry the AC directly, and the battery barely gets touched. On a good day, a 550W panel gives about 400W around midday, after heat, dust and wiring losses. So 6 panels give roughly 2,400W at their best, enough for a 1HP or 1.5HP inverter AC plus the fridge and fans, with some left to charge the battery.
+
+Early morning, late afternoon and cloudy days give much less. When the panels can't keep up, the inverter takes the rest from the battery.
+
+Every AC you run in the day needs extra panels on top of what the rest of your home uses. A 1HP inverter AC running 6 hours uses about 4.2kWh. Each 550W panel gives about 1.6kWh on a good day, so that's about 3 extra panels. That's why a 5kVA system usually goes from 6 panels toward 10 when there's an AC in the day.
+
+## How to Run AC on Solar at Night in Magodo or Festac
+
+At night, the battery carries the AC on its own, so the battery decides how long it lasts.
+
+Here are rough figures for common battery banks. Lithium is used to about 85% and tubular to about half, with about 10% lost in the inverter:
+
+| Battery bank | Usable storage | 1HP inverter AC alone (about 700W) | AC plus fans, fridge, lights (about 1,200W) |
+|---|---|---|---|
+| Four 12V 200Ah tubular | about 4.8kWh | about 6 hours | about 3 to 4 hours |
+| 48V 100Ah lithium | about 4.3kWh | about 5 to 6 hours | about 3 hours |
+| 48V 200Ah lithium | about 8.5kWh | about 11 hours | about 6 to 7 hours |
+
+To run a 1HP inverter AC and the rest of the house for 8 hours at night, you need about 10.7kWh you can use. That's roughly 12 to 13kWh of lithium on the label.
+
+That's a big battery, and it's the most expensive part of the plan. It also needs about 8 panels just to refill it on a good day, and about 10 in July and August, before anything you run in the day.
+
+Our guide on [how to calculate inverter battery backup time](/blog/how-to-calculate-inverter-battery-backup-time) shows how to work this out for your own appliances.
+
+## Can I Run AC on Solar Without a Battery in Ikorodu?
+
+Some inverters can, but it's not a good idea.
+
+A few hybrid inverters can run straight from the panels with no battery. The trouble is that a cloud can cut the panels' output in seconds. The AC then stops, or the inverter trips, and the compressor tries to start again a moment later. That's hard on both.
+
+And without a battery, the AC stops at sunset, which is when most people want it.
+
+Even a small battery smooths this out. It covers the gaps when a cloud passes and keeps the AC steady.
+
+## Can I Run AC Directly on Solar Panels?
+
+Only with an AC made for it.
+
+A normal AC runs on the same power as your sockets, so it needs an inverter between it and the panels. Some ACs are sold as "solar ACs". Some of these run on DC straight from panels in the day, and some switch between solar and NEPA. They still need a battery or NEPA to run at night.
+
+If you're looking at one, check what it runs on, how many panels it needs, and what happens at night before you buy.
+
+## How Can I Make My AC Last Longer on Solar in Sangotedo or VI?
+
+Use less power per hour, and cool the room while the sun is out.
+
+These steps help:
+
+- Set the AC to 24 or 25°C, not 16 or 18°C. Each degree lower makes it work harder.
+- Cool the room in the afternoon on solar, then close the doors and curtains before evening.
+- Use the sleep mode or the timer, so it switches off in the early hours when the room is cooler.
+- Clean the filter every few weeks. A dusty filter makes the AC run longer.
+- Cool one room at night, not the whole house.
+- Keep the freezer, pressing iron and pumping machine off while the AC runs on battery.
+
+A family in Ikota that cools one bedroom at 25°C can get far more hours from the same battery than one cooling two rooms at 18°C.
+
+If you're not sure what size of system your AC needs, PowerNexa can size it for you.
+
+## Is It Safe to Connect an AC to Your Inverter Yourself?
+
+It's not a good idea.
+
+An AC pulls a lot of current, so it needs the right cable size, its own breaker and correct wiring at the inverter and the DB. A cable that's too thin can heat up and start a fire. An AC on an inverter that's too small can trip it again and again and shorten its life.
+
+Leave the wiring to a qualified installer.
+
+## What to Tell an Installer in Ogba, Ojodu or Anywhere in Lagos
+
+Before you ask for a quote, note:
+
+- How many ACs you want on solar, and their HP
+- Whether each one is an inverter or non-inverter AC, with a photo of the label
+- When you want them to run: in the day, at night, or both
+- How many hours a night you want the AC on
+- Your other appliances, like the fridge, freezer and pumping machine
+
+That list makes it much easier to get the inverter, battery and panels right the first time.
+
+PowerNexa supplies and installs inverters, batteries and solar panels sized to carry your AC, and handles everything from start to finish. You can read how we do it on our [inverter installation](/services/inverter-installation) and [solar panel installation](/services/solar-panel-installation) pages, or [get a quote](/get-a-quote) to get started.
+
+## The Bottom Line: How to Run AC on Solar?
+
+Use an inverter AC, put it on an inverter big enough to start it, and give it enough battery and panels for the hours you want it on.
+
+The simplest way to see it:
+
+In the day, the panels carry the AC. At night, the battery does.
+
+Running AC in the day on solar is easy to plan for with a few extra panels. Running it all night needs a large battery, so decide how many hours you need before you buy. With the right sizes from the start, your AC can keep running long after NEPA takes light.`,
+  },
 ];
